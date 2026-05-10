@@ -1,0 +1,15 @@
+# Pasta de sistema do Godot 4 (Obrigatório)
+.godot/
+
+# Arquivos de importação (Obrigatório para evitar conflitos de metadados)
+*.import
+
+# Configurações de exportação (Opcional - útil ignorar se tiverem senhas de Android/iOS)
+export_presets.cfg
+
+# Pasta de builds do Android
+android/
+
+# Arquivos temporários de sistema
+.DS_Store
+Thumbs.db
